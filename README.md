@@ -1,4 +1,4 @@
-# Basic Mode
+# Simple Mode
 
 Brings back how Stormworks 0.10 played with Advanced Vehicles turned off: power and fluid are sent along
 logic wires, with no pipes.
